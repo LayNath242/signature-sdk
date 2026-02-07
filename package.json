@@ -2,16 +2,24 @@
   "name": "selendra-sdk",
   "version": "1.0.0",
   "description": "Simple Selendra blockchain SDK",
-  "main": "src/index.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "type": "module",
   "scripts": {
-    "start": "node src/example.js"
+    "build": "tsc",
+    "start": "npm run build && node dist/examples/sendTransaction.js",
+    "example:native": "tsx src/examples/sendTransaction.ts",
+    "example:token": "tsx src/examples/sendTokenTransaction.ts"
   },
   "dependencies": {
     "dotenv": "^16.3.1",
     "ethers": "^6.9.0"
   },
-  "devDependencies": {},
-  "keywords": ["blockchain", "transaction", "signature", "selendra"],
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": ["blockchain", "transaction", "signature", "selendra", "typescript"],
   "license": "MIT"
 }
