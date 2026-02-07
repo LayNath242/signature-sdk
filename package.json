@@ -1,0 +1,17 @@
+{
+  "name": "selendra-sdk",
+  "version": "1.0.0",
+  "description": "Simple Selendra blockchain SDK",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/example.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  },
+  "devDependencies": {},
+  "keywords": ["blockchain", "transaction", "signature", "selendra"],
+  "license": "MIT"
+}
