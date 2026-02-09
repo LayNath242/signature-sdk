@@ -11,7 +11,8 @@
     "example:native": "tsx src/examples/sendTransaction.ts",
     "example:token": "tsx src/examples/sendTokenTransaction.ts",
     "example:erc20": "tsx src/examples/testAllErc20.ts",
-    "example:dex": "tsx src/examples/testDexSdk.ts"
+    "example:dex": "tsx src/examples/testDexSdk.ts",
+    "example:secure": "tsx src/examples/testSecureSignature.ts"
   },
   "dependencies": {
     "dotenv": "^16.3.1",
